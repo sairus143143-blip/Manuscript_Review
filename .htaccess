@@ -1,0 +1,3 @@
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^$ %{REQUEST_URI}index.php [R=302,L,QSD]
